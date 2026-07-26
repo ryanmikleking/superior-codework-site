@@ -1,0 +1,24 @@
+@use "../../../styles/variables" as *;
+@use "../../../styles/mixins" as *;
+.SloganSection {
+  height: 70vh;
+  background-image: url("../../../assets/business-img.jpg");
+  background-size: cover;
+  background-position: center;
+  opacity: 50%;
+  
+}
+.beginingSloganText, .endSloganText {
+    color: $text-dark;
+    font-family: $font-primary;
+    font-size: clamp(1rem, 2vw, 2.5rem);
+    
+  }
+  .beginingSloganText {
+    position: absolute;
+    transform: translate(5%, -650%);
+  }
+  .endSloganText {
+    position: absolute;
+    transform: translate(90%, -500%);
+  }

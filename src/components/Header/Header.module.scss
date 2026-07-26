@@ -1,0 +1,65 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+@keyframes letter-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+.Header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 1rem 2rem;
+
+  color: white;
+
+  background-image: url("../../assets/sl_031420_28950_16.jpg");
+  background-size: cover;
+
+  box-shadow:
+    0 6px 18px rgba(96, 165, 250, 0.12),
+    0 2px 8px rgba(15, 23, 42, 0.05);
+
+  .companyTitleAnimated {
+    display: flex;
+    font-family: $font-header;
+    font-size: clamp(1rem, 3vw, $font-size-header);
+    font-weight: $font-weight-logo;
+    letter-spacing: 0.05em;
+    
+    span {
+      display: inline-block;
+      animation: letter-bounce 1.2s ease-in-out 1;
+      color: white;
+      text-shadow: 0 0 20px rgba(108, 109, 110, 0.35);
+      background: linear-gradient(
+        135deg,
+        #1e3a8a 0%,
+        #2563eb 50%,
+        #3b82f6 100%
+      );
+      background-clip: text;
+      color: transparent;
+      @for $i from 1 through 20 {
+        &:nth-child(#{$i}) {
+          animation-delay: #{$i * 0.1}s;
+        }
+      }
+    }
+    @media (max-width: $bp-md) {
+      span {
+        display: none;
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+@use "../../../styles/variables" as *;
+.AboutCompanySection {
+    padding: 6rem;
+    text-align: center;
+    font-family: $font-primary;
+    border-bottom: solid 1px $text-light;
+    h2 {
+        color: $text-dark;
+        margin-bottom: 2rem;
+    }
+    p {
+        color: $text-light;
+        font-size: 1.25rem;
+    }
+}

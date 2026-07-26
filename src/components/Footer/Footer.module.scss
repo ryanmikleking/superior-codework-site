@@ -1,0 +1,29 @@
+@use "../../styles/variables" as *;
+.Footer {
+    width: 100%;
+    background: linear-gradient(
+    to top,
+    #1e3a8a 0%,
+    #2563eb 10%,
+    #3b82f6 50%,
+    #60a5fa 90%,
+    #e4e2e2 100%
+  );
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #ffff;
+  .socialIcons{
+    display: flex;
+  }
+  .socialIconSpace{
+    margin: .6rem;
+    cursor: pointer;
+    font-size: 1.25rem;
+  }
+  img {
+    margin-bottom: 1rem;
+  }
+}
